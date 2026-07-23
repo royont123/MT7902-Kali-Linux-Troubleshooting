@@ -23,7 +23,7 @@ Problems with MT7902
 
 **Laptop:** ASUS (model with MediaTek MT7902 WiFi card)
 
-**WiFi Card:** MediaTek MT7902 (PCI ID: 14c3:0616)
+**WiFi Card:** MediaTek MT7902 (PCI ID: xxxx)
 - Also sold as: Filogic 330
 
 **Operating System:** Kali Linux 2024.x
@@ -48,7 +48,7 @@ lspci -nn | grep -i network
 
 **Output:**
 ```
-05:00.0 Network controller [0280]: MEDIATEK Corp. Device [14c3:0616]
+05:00.0 Network controller [0280]: MEDIATEK Corp. Device [xxxx:xxxx]
 ```
 
 ### Firmware Error
@@ -127,14 +127,14 @@ Attempted to use phone USB tethering to download firmware:
 ```bash
 # Interface detected
 ip link
-# Interface: enx228e65211ea0
+# Interface: enx228e652xxxxx
 
 # Tried to get IP via DHCP
-sudo dhcpcd -4 enx228e65211ea0
+sudo dhcpcd -4 enx228e652xxxxx
 
 # Result: Got 169.254.x.x (APIPA address)
-ip addr show enx228e65211ea0
-# inet 169.254.75.249/16
+ip addr show enx228e652xxxxx
+# inet 169.254.xx.xxx/xx
 ```
 
 **Result:** ❌ Failed
